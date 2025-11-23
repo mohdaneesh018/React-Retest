@@ -1,0 +1,115 @@
+ 1. What is React, and why is it used for building user interfaces?
+=>
+React is an Javascript library. It is build in user Interfaces because the react is an very fast rendering by using virtual dom.
+It is used in reusable components. It's created in used interface on a web browser.
+
+2. Explain the concept of the Virtual DOM and how it improves performance.
+=>
+Virtual DOM(Document Object  Model) are the light weight copy of real DOM. Virtual DOM the rendering or re-rendering are very fast in react library.
+
+3. What are the main differences between class components and functional components?
+=>
+Class Components are refers to the process of it is an javascript class in updates part in very slower and it is an extends from React Components class. Class keyword used javascript using render method.
+Functional Components are refers to the process it is used in modeing in react and the updates parts will be the very fast.
+
+4. What is JSX, and why is it preferred over plain JavaScript?
+=>
+JSX stands for Javascript or HTML both.
+It is preferred over plain JavaScript because the jsx can be seperated file inside this file code will be executed in javascript foam or both html.
+
+5. Explain the concept of “one-way data flow” in React.
+
+6. What are props in React, and how do they differ from state?
+=>
+Props are refers to the process the pass data from parents components to child components.
+
+7. What is state management, and why is it important in React applications?
+=>
+State Management are process current data of an components. It is important in react applications because the state can access in react code by using useState.
+
+8. What are React Hooks, and why were they introduced?
+=>
+React hooks mainly types of in react library.Such as-
+useState, useEffect, useMemo, useNavigate, etc.
+
+9. Explain the purpose of the useState hook.
+=>
+The purpose of useState hook are the means of initialized of the state. useState means the state will update and managed by useState.
+
+10. Explain the purpose of the useEffect hook and when it is used.
+=>
+useEffect hooks means the data can be handle in side effects on load on a browser. It is used in API calls and DOM manipulation.
+There are 4 dependencies- 
+No dependencies, empty dependencies, single dependencies, multiple dependencies.
+
+11. What are controlled and uncontrolled components in React?
+=>
+Controlled components are managed by the react state. It is complex form of an data and used in react-state.
+Uncontrolled components are managed by the DOM ref. It is an simpler forms of an data.
+
+12. What is React Context, and when should you use it?
+=>
+Context API is React’s built-in way to share data globally without prop drilling. Best for small to medium applications  
+13. Explain what lifting state up means in React and why it is important=>
+Lifting State means this state 
+
+14. What is component re-rendering, and what causes it in React?
+Component re-rendering is the process of updating a user interface to reflecting new data. when a components state and props are change, or when a parent component re-renders.
+
+15. What is React’s reconciliation process?
+=>
+React reconciliation process means the process should be an React performing can update the component's in the form of virtual DOM representation.
+It compares between old virtual DOM into new virtual DOM.
+
+16. What are higher-order components (HOCs) in React?
+
+17. Explain the purpose of React Fragments.
+=>
+Purpose of React Fragments are allows the group of a list of children without creating an extra DOM element. 
+Syntax =
+<>
+    <h1>Hello</h1>
+    <p>Nice</p>
+</>
+
+18. What is the significance of the key prop in lists?
+=>
+The key prop in React is a special string attribute it is included when rendering lists of elements or components. 
+It's key the purpose is to help React are identify which items in a list have updates, added,removed during the reconciliation process.
+
+19. What is prop drilling, and how can it be avoided?
+=>
+Prop drilling refers to the process of the data passed from parents to child components.
+
+20. What is memoization in React, and why is it important?
+=>
+Memoization in React are the used in useMemo hook and the useMemo are used in memoize the function and the catched in the calculations.
+
+21. Explain what React Router is and why it is used.
+=>
+React Router is an used in react because React Router is an library that provides a set of higher-level routing components.
+It is specifically designed for web applications using an React.
+
+22. What is server-side rendering (SSR) in React, and what benefits does it provide?
+
+23. Explain the concept of lazy loading in React.
+=>
+Lazy loading in React is a technique used to defer the loading of components, modules they are actually needed improving the initial 
+loading time and performance of your application is better.
+
+24. What is Redux, and why is it used alongside React?
+=>
+Redux is a predictable state management library. It keeps all the application state in one centralized store reducers should be decide and then after updates the data.
+Redux are used in easier to bug, login of an clean code, maintainable. Redux is best in large applications.
+Redux can some Keyword => 
+Single Store — one global state, 
+Unidirectional Data Flow,
+Reducers — pure functions that update state,
+Dispatch — sends action, and
+Redux DevTools — debugging tool
+
+25. What are React performance optimization techniques you can apply in large applications?
+=>
+React performance optimization techniques with the help of memoization and lazy-loading. 
+memoization includes in useMemo(), useCallback().
+lazy-loading includes react.lazy.
